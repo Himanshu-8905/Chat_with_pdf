@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.pklz
+*.pickle
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+*.env
+
+# Jupyter
+.ipynb_checkpoints
+
+# VSCode / IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit cache
+.streamlit/
+
+# FAISS index
+faiss_index/
+*.faiss
+
+# Logs
+*.log
+
+# PyInstaller
+*.spec
+build/
+dist/
+
+# Coverage / Testing
+htmlcov/
+.coverage
+.cache
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+
+# Node (if you add frontend stuff later)
+node_modules/
+
+# Google API keys and secrets
+*.json
+*.yaml
